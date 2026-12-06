@@ -336,7 +336,7 @@ La demostración utiliza la biblioteca estándar de Python y no requiere instala
 
 La actualización de las previsiones meteorológicas requiere conexión a Internet.
 
-## 📽️ Presentación y documentación
+## Presentación y documentación
 
 - [Presentación del hackathon (PDF)](FireRisk-DATAMAD-PRESENTACIÓN.pdf)
 - [Presentación del hackathon (PowerPoint)](FireRisk-DATAMAD-PRESENTACIÓN.pptx)
@@ -345,7 +345,7 @@ La actualización de las previsiones meteorológicas requiere conexión a Intern
 - [Fuentes de datos](docs/FUENTES_DE_DATOS.md)
 - [Limitaciones](docs/LIMITACIONES.md)
 
-## 🌱 Impacto potencial
+## Impacto potencial
 
 FireRisk Madrid busca demostrar cómo la ingeniería de datos y la inteligencia artificial pueden contribuir a la protección del medioambiente.
 
