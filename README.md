@@ -19,8 +19,7 @@
 La plataforma integra datos históricos de incendios, información meteorológica, variables territoriales y simulaciones climáticas para estimar el riesgo de incendios a nivel municipal y facilitar la planificación de los recursos preventivos disponibles.
 
 El proyecto busca transformar grandes volúmenes de información en una herramienta accesible que permita tomar decisiones fundamentadas en datos.
-
-📄 [Ver presentación del proyecto](FireRisk-DATAMAD-PRESENTACIÓN.pdf)
+ [Ver presentación del proyecto](FireRisk-DATAMAD-PRESENTACIÓN.pdf)
 
 ![Mapa interactivo de FireRisk Madrid](docs/demo/home.png)
 
@@ -134,6 +133,7 @@ Incluye mapas interactivos, información municipal y análisis de patrones tempo
 Consulta individualizada de cada municipio, permitiendo comparar su historial de incendios con las estimaciones de riesgo.
 
 ![Perfil municipal](docs/demo/profile.png)
+![Perfil municipal](docs/demo/profile2.png)
 
 ### Escenarios climáticos futuros
 
